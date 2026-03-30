@@ -1,0 +1,50 @@
+HTML(HyperText Markup Language) is used to structure content on the web using elements(tags)
+
+ex: <h1> Hello World</h1>
+    <p>This is paragraph</p>
+
+
+HTML Document structure
+
+<!DOCTYPE html>
+<html>
+<head>
+ <title> My Page</title>
+</head>
+<body>
+ <h1>Hello</h1>
+</body>
+</html>
+
+Definitions
+<!DOCTYPE> -> tells browser HTML5
+<html> -> root element
+<head> -> metadata(title, CSS, SEO)
+<body> -> visible content
+
+HTML Tags & elements
+
+An element = opening tag + content + closing tag
+ ex: <p>This is text</p>
+
+Self Closing elements
+ ex: <img src="img.png"/>
+     <input type="text"/>
+
+Block vs Inline elements
+
+Block Elements - Take full width
+                 Start on new line
+
+    ex: <div> DIV </div>
+        <p> paragraph </p>
+        <section> Section </section>
+
+Inline Elements - Take only required space
+
+    ex: <span>Span</span>
+        <a href="#">Link</a>
+        <strong>Bold</strong>
+
+Semantic HTML
+
