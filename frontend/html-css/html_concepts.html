@@ -1,0 +1,364 @@
+<!-- HTML(HyperText Markup Language) is used to structure content on the web using elements(tags)  -->
+
+<!-- ex:  -->
+<h1> Hello World</h1>
+    <p>This is paragraph</p>
+
+
+<!-- HTML Document structure -->
+
+<!DOCTYPE html>
+<html>
+<head>
+ <title> My Page</title>
+</head>
+<body>
+ <h1>Hello</h1>
+</body>
+</html>
+
+<!-- Definitions
+<!DOCTYPE> -> tells browser HTML5
+<html> -> root element
+<head> -> metadata(title, CSS, SEO)
+<body> -> visible content -->
+
+<!-- HTML Tags & elements
+
+An element = opening tag + content + closing tag -->
+ <!-- ex:  -->
+ <p>This is text</p>
+
+<!-- Self Closing elements -->
+ <!-- ex: -->
+  <img src="img.png"/>
+     <input type="text"/>
+
+<!-- Block vs Inline elements
+
+Block Elements - Take full width
+                 Start on new line -->
+
+    <!-- ex:  -->
+    <div> DIV </div>
+        <p> paragraph </p>
+        <section> Section </section>
+
+<!-- Inline Elements - Take only required space -->
+
+    <!-- ex:  -->
+    <span>Span</span>
+        <a href="#">Link</a>
+        <strong>Bold</strong>
+
+Semantic HTML(very important)
+Semantic tags describe the meaning, not appearance.
+
+<!-- ex:  -->
+ <header> Page Header </header>
+    <nav> Navigation </nav>
+    <article> Article: Independent content </article>
+    <footer> Footer </footer>
+    <aside> Sidebar </aside>
+    <section> Section of content/ Grouped content </section>
+
+<!-- ex: -->
+
+<header> <nav>Menu</nav></header>
+
+<section>
+    <article>Blog Post</article>
+</section>
+
+<footer>Copyright</footer>
+
+<!-- Improves SEO and Accessibility. -->
+
+<!-- Non-semantic elements are those that do not convey meaning or context to the content they contain. They are often used for styling or layout purposes only. -->
+
+<!-- ex:  -->
+    <div> Non-semantic container </div>
+        <span> Non-semantic inline </span>
+    <b> Bold text without meaning </b>
+        <i> Italic text without meaning </i>
+<!-- Avoid using non-semantic elements when semantic alternatives are available. -->
+
+<!-- Headings
+Headings are defined with the <h1> to <h6> tags, where <h1> defines the most important heading and <h6> defines the least important heading. -->
+<!-- ex:  -->
+<h1>Main Title</h1>
+    <h2>Subtitle</h2>
+        <h3>Section Title</h3>
+            <h4>Subsection Title</h4>
+                <h5>Minor Heading</h5>
+                    <h6>Least Important Heading</h6>
+
+<!-- Use headings to create a clear content hierarchy. -->
+<!-- Important for SEO and accessibility. -->
+<!-- Use only one <h1> per page for the main title. -->
+<!-- Use headings in a nested manner without skipping levels. -->
+<!-- ex: Avoid this -->
+<h1>Main Title</h1>
+    <h3>Section Title</h3> <!-- Skipped h2 -->  
+        <h4>Subsection Title</h4>
+            <h6>Least Important Heading</h6> <!-- Skipped h5 -->
+                <h5>Minor Heading</h5> <!-- Out of order -->
+
+<!-- This disrupts the content hierarchy and can confuse users and search engines. -->
+
+
+<!-- Paragraph & Text Formatting -->
+<!-- Paragraphs are defined with the <p> tag. -->
+<!-- ex:  -->
+<p>This is a paragraph of text. It provides information about a specific topic.</p>     
+<!-- Use multiple paragraphs to break up content for better readability. -->    
+<p>This is another paragraph of text. It continues to provide information on the topic introduced in the previous paragraph.</p>
+<!-- Text Formatting Tags -->
+<!-- ex:  -->
+<strong>Bold Text</strong>  <!-- Important text -->
+    <em>Italic Text</em>    <!-- Emphasized text -->
+    <u>Underlined Text</u>  <!-- Underlined text -->
+    <mark>Highlighted Text</mark> <!-- Highlighted text -->
+    <small>Smaller Text</small>   <!-- Fine print or disclaimers -->
+    <del>Deleted Text</del>       <!-- Removed text -->
+    <ins>Inserted Text</ins>     <!-- Added text -->    
+<!-- Use text formatting tags to enhance the meaning and emphasis of specific parts of your content. -->
+
+<!-- Avoid overusing text formatting tags, as this can make the content harder to read. -->
+
+<!-- Use semantic tags like <strong> and <em> instead of purely visual tags like <b> and <i> for better accessibility. -->
+
+
+<!-- Links -->
+<!-- Links are defined with the <a> tag. -->
+<!-- ex:  -->
+<a href="https://www.example.com">Visit Example</a>
+    <a href="mailto:example@example.com">Email Example</a>
+        <a href="#section1">Jump to Section 1</a>
+            <a href="file.pdf" download>Download PDF</a>
+                <a href="tel:+1234567890">Call Now</a>
+                    <a href="https://www.example.com" target="_blank">Open in New Tab</a>
+<!-- Use descriptive link text that clearly indicates the destination or action. -->
+<!-- Ensure links are accessible by providing sufficient contrast and using underlines or other visual cues. -->
+<!-- Use relative URLs for internal links and absolute URLs for external links. -->
+<!-- Avoid using generic link text like "click here" or "read more." -->
+<!-- This does not provide context about the link's destination. -->
+<!-- Use the title attribute to provide additional information about the link when necessary. -->
+<a href="https://www.example.com" title="Visit Example Website">Visit Example</a>
+
+<!-- This helps users understand the link's purpose before clicking. -->
+
+<!-- Images -->
+<!-- Images are defined with the <img> tag. -->
+<!-- ex:  -->
+<img src="image.jpg" alt="Description of the image">
+    <img src="logo.png" alt="Company Logo">
+        <img src="chart.png" alt="Sales Chart">
+            <img src="icon.png" alt="Icon for the button">
+                <img src="banner.jpg" alt="Banner Image">
+<!-- Use the alt attribute to provide a descriptive text alternative for images. -->
+<!-- This improves accessibility for users with visual impairments and helps with SEO. -->
+<!-- Optimize image file sizes to improve page load times. -->
+<!-- Use appropriate image formats (JPEG, PNG, SVG, WebP) based on the type of image. -->
+<!-- Use responsive images with the srcset attribute to serve different image sizes based on the device's screen size. -->
+<img src="image-small.jpg" 
+     srcset="image-small.jpg 600w, image-medium.jpg 1200w, image-large.jpg 1800w" 
+     sizes="(max-width: 600px) 600px, 
+            (max-width: 1200px) 1200px, 
+            1800px" 
+     alt="Responsive Image">    
+<!-- This ensures optimal image quality and performance across various devices. -->
+
+<!-- Avoid using images for decorative purposes without alt text. -->
+<!-- If an image is purely decorative, use an empty alt attribute (alt="") to indicate this to screen readers. -->
+<img src="decorative.png" alt="">   
+
+<!-- This prevents screen readers from announcing unnecessary information. -->
+
+<!-- lists -->
+
+<!-- Lists are defined with the <ul>, <ol>, and <li> tags. -->
+<!-- ex:  -->
+<!-- Unordered List -->
+<ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+</ul>   
+
+<!-- Ordered List -->
+<ol>
+    <li>First Item</li>
+    <li>Second Item</li>
+    <li>Third Item</li>
+</ol>   
+
+<!-- Use unordered lists for items without a specific order and ordered lists for items that require a sequence. -->
+<!-- Nest lists within other lists to create sub-items when necessary. -->
+<!-- ex:  -->
+<ul>
+    <li>Fruits
+        <ul>
+            <li>Apple</li>
+            <li>Banana</li>
+        </ul>
+    </li>
+    <li>Vegetables
+        <ul>
+            <li>Carrot</li>
+            <li>Broccoli</li>
+        </ul>
+    </li>
+</ul>   
+
+<!-- This helps organize content hierarchically. -->
+<!-- Avoid using lists for non-list content. -->
+<!-- This can confuse users and screen readers. -->
+<!-- Use lists to present related items clearly and concisely. -->  
+<!-- This improves readability and comprehension. -->
+<!-- Use CSS for styling lists instead of inline styles or deprecated attributes. -->
+
+<!-- This ensures separation of content and presentation. -->
+
+<!-- tables -->
+<!-- Tables are defined with the <table>, <tr>, <th>, and <td> tags. -->
+<!-- ex:  -->
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>City</th>
+    </tr>
+    <tr>
+        <td>John</td>
+        <td>25</td>
+        <td>New York</td>
+    </tr>
+    <tr>
+        <td>Jane</td>
+        <td>30</td>
+        <td>Los Angeles</td>
+    </tr>
+</table>
+
+<!-- Use tables for tabular data only. -->
+<!-- Avoid using tables for layout purposes as it can lead to accessibility issues and poor SEO. -->
+<!-- Use the scope attribute on header cells to associate them with their corresponding data cells. -->
+<th scope="col">Name</th>
+<th scope="row">John</th>
+<!-- This improves accessibility for screen readers. -->
+<!-- Use the <caption> tag to provide a title or description for the table. -->
+<table>
+    <caption>Employee Information</caption>
+    ...
+</table>
+<!-- This helps users understand the context of the table. -->
+<!-- Use CSS for styling tables instead of inline styles or deprecated attributes. -->
+<!-- This ensures separation of content and presentation. -->
+<!-- Avoid using complex table structures with nested tables or excessive rowspan/colspan attributes. -->
+<!-- This can make the table difficult to read and navigate. -->
+<!-- Keep tables simple and well-organized for better usability. -->    
+
+<!-- Forms -->
+<!-- Forms are defined with the <form> tag and various input elements. -->
+<!-- ex:  -->
+<form action="/submit" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    <br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br>
+    <input type="submit" value="Submit">
+</form> 
+
+<!-- Use the <label> tag to associate labels with form controls for better accessibility. -->
+<label for="username">Username:</label>
+<input type="text" id="username" name="username">
+<!-- This helps screen readers identify form fields. -->
+<!-- Use appropriate input types (text, email, password, etc.) to enhance user experience and validation. -->
+<input type="email" name="user_email">
+<!-- This enables built-in validation for email format. -->
+<!-- Use the required attribute to indicate mandatory fields. -->
+<input type="text" name="full_name" required>
+<!-- This prevents form submission if the field is empty. -->
+<!-- Group related form elements using the <fieldset> and <legend> tags. -->
+<fieldset>
+    <legend>Personal Information</legend>
+    ...
+</fieldset>
+<!-- This improves form organization and accessibility. -->
+<!-- Use CSS for styling forms instead of inline styles or deprecated attributes. -->
+<!-- This ensures separation of content and presentation. -->
+<!-- Avoid using excessive form fields or complex layouts that can overwhelm users. -->
+<!-- Keep forms simple and user-friendly for better usability. -->      
+
+Form attributes
+action: URL where form data is sent
+method: HTTP method (GET, POST)
+enctype: encoding type for file uploads
+name: name of the form
+target: where to display the response
+autocomplete: enable/disable autocomplete
+novalidate: disable built-in validation 
+<!-- ex:  -->
+<form action="/submit" method="post" enctype="multipart/form-data" name="myForm" target="_blank" autocomplete="on" novalidate>
+    ...
+</form> 
+
+<!-- Use appropriate form attributes to control form behavior and enhance user experience. -->
+<!-- This ensures proper handling of form submissions and data. -->
+<!-- Avoid using deprecated form attributes or inline styles. -->
+<!-- This can lead to compatibility issues and poor maintainability. -->
+
+
+DIV vs SPAN
+<div> is a block-level element used to group larger sections of content.
+<span> is an inline element used to style or group small portions of text within a line.   
+
+<!-- ex:  -->
+<div>
+    <h2>Section Title</h2>
+    <p>This is a paragraph within a div.</p>            
+</div>
+
+<span style="color: red;">This text is red.</span>
+
+<!-- Use <div> for larger content sections and <span> for inline text styling. -->
+<!-- This helps maintain proper document structure and readability. -->
+<!-- Avoid using <div> for inline content and <span> for block-level content. -->
+<!-- This can lead to layout issues and confusion. -->  
+
+
+<!-- attributes -->
+<!-- Use attributes to define properties of HTML elements. -->
+<!-- Common attributes include id, class, style, title, and data-* attributes. -->
+<!-- Example: -->
+<div id="main-content" class="container" style="margin: 10px;" title="Main content area">
+    <h2>Section Title</h2>
+    <p>This is a paragraph within a div.</p>
+</div>
+<span data-role="highlight" class="red-text">This text is red.</span>   
+<!-- Use id for unique element identification and class for grouping similar elements. -->
+<!-- Use data-* attributes to store custom data for JavaScript manipulation. -->
+
+<!-- Accessibility -->
+<!-- Ensure all interactive elements are accessible via keyboard navigation. -->
+<!-- Use semantic HTML elements to improve accessibility and SEO. -->
+<!-- Provide alternative text for images using the alt attribute. -->
+<!-- Use ARIA attributes when necessary to enhance accessibility for dynamic content. -->
+<!-- ex:  -->
+<img src="image.jpg" alt="Description of the image">
+<button aria-label="Close">X</button>
+<!-- Test your HTML with screen readers and accessibility tools to ensure usability for all users. -->
+<!-- Follow WCAG (Web Content Accessibility Guidelines) for best practices in web accessibility. -->    
+<!-- This ensures your web content is inclusive and accessible to a wider audience. -->
+
+tabindex: Specifies the tab order of an element when navigating with the keyboard.
+<!-- ex:  -->
+<button tabindex="1">First Button</button>
+    <button tabindex="2">Second Button</button>
+        <button tabindex="3">Third Button</button>
+<!-- Use tabindex to control the focus order of interactive elements for better keyboard navigation. -->
+<!-- Avoid using positive tabindex values excessively, as it can create a confusing navigation order. -->
+<!-- Use tabindex="0" to include elements in the natural tab order and tabindex="-1" to make elements focusable programmatically. -->   
